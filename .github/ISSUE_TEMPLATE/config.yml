@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download German Grammar B1 on the Apple App Store
+    url: https://apps.apple.com/app/apple-store/id6739429891?pt=126592959&ct=github_german-grammar-b1-ios&mt=8
+    about: Try the latest release on iPhone or iPad first!
+  - name: Ask a Question or Join Community Discussions
+    url: https://github.com/ingoampt/german-grammar-b1-ios/discussions
+    about: Share general thoughts, workflows, or questions with other users.
