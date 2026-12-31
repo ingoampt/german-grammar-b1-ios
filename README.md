@@ -5,7 +5,7 @@
 <h1 align="center">German Grammar B1</h1>
 
 <p align="center">
-  <strong>200+ structured B1 German grammar lessons covering exam-critical topics on iPhone & iPad ($2.99 one-time).</strong>
+  <strong>200+ structured B1 German grammar lessons covering exam-critical topics on iPhone & iPad.</strong>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <code>iOS 18.1+</code> &middot; <code>Education</code> &middot; <code>Version 1.0</code> &middot; <code>$2.99</code> &middot; Built by <a href="https://ingoampt.com">INGOAMPT</a> (Vienna, Austria)
+  <code>iOS 18.1+</code> &middot; <code>Education</code> &middot; <code>Version 1.0</code> &middot; Built by <a href="https://ingoampt.com">INGOAMPT</a> (Vienna, Austria)
 </p>
 
 ---
